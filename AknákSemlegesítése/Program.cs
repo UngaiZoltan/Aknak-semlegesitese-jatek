@@ -8,6 +8,8 @@
             int oszlopok = 0;
             int sorok = 0;
 
+            int lovesekSzama = 0;
+
             do
             {
                 Console.Clear();
@@ -57,6 +59,7 @@
 
             Console.Clear();
 
+            bool kilep = false;
             int lovesOszlopa = 0;
             int lovesSora = 0;
 
@@ -64,7 +67,24 @@
             {
                 Console.Clear();
                 Console.WriteLine("Lövés oszlopa: ");
-                lovesOszlopa = Convert.ToInt32(Console.ReadLine());
+
+                string lovesOszlopaStr = Console.ReadLine().ToLower();
+
+                if (lovesOszlopaStr == "exit")
+                {
+                    kilep = true;
+                    break;
+                }
+                else if (lovesOszlopaStr == "map")
+                {
+                    TerkepKirajzolasa(terkep);
+                    Console.WriteLine("Nyomj meg egy gombot a folytatáshoz...");
+                    Console.ReadKey();
+                }
+                else
+                {
+                    lovesOszlopa = Convert.ToInt32(lovesOszlopaStr);
+                }
 
             } while (lovesOszlopa < 1 || lovesOszlopa > oszlopok);
 
@@ -73,14 +93,36 @@
                 Console.Clear();
                 Console.WriteLine($"Lövés oszlopa: {lovesOszlopa}");
                 Console.WriteLine("Lövés sora: ");
-                lovesSora = Convert.ToInt32(Console.ReadLine());
+
+                string lovesSoraStr = Console.ReadLine().ToLower();
+
+                if (lovesSoraStr == "exit")
+                {
+                    kilep = true;
+                    break;
+                }
+                else if (lovesSoraStr == "map")
+                {
+                    TerkepKirajzolasa(terkep);
+                    Console.WriteLine("Nyomj meg egy gombot a folytatáshoz...");
+                    Console.ReadKey();
+                }
+                else
+                {
+                    lovesSora = Convert.ToInt32(lovesSoraStr);
+                }
 
             } while (lovesSora < 1 || lovesSora > sorok);
+
+            lovesekSzama++;
 
             Console.Clear();
 
             Console.WriteLine($"Lövés oszlopa: {lovesOszlopa}");
             Console.WriteLine($"Lövés sora: {lovesSora}");
+
+            // LÖVÉS
+
 
         }
 

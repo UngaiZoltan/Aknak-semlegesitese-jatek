@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AknákSemlegesítése")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52e6272f268db9931515ca9a425c5c86a38cfcf5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdac6a5f5729b8565d3bd49850360418ca6f65c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("AknákSemlegesítése")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AknákSemlegesítése")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
