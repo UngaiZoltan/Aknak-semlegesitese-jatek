@@ -21,7 +21,7 @@
                 Console.WriteLine($"Oszlopok száma: {oszlopok}");
 
                 Console.WriteLine("Add meg a pálya sorainak számát: ");
-                sorok = Convert.ToByte(Console.ReadLine());
+                sorok = Convert.ToInt32(Console.ReadLine());
 
             } while (sorok < 5 || sorok > 20);
 
@@ -54,7 +54,7 @@
             int lovesekSzama = 0;
             int semlegesitettAknak = 0;
             bool kilep = false;
-            string uzenet = "Kezdődik a semlegesítés!";
+            string utolsoUzenet = "Kezdődik a semlegesítés!";
 
             while (semlegesitettAknak < aknakSzama && kilep == false)
             {
@@ -68,7 +68,7 @@
 
                 Console.Clear();
                 Console.WriteLine($"Lövések: {lovesekSzama} | Megmaradt aknák: {megmaradtAknak} | Hatékonyság: {hatekonysag:0.##}%");
-                Console.WriteLine(uzenet);
+                Console.WriteLine(utolsoUzenet);
                 Console.WriteLine();
 
                 int lovesOszlopa = 0;
@@ -99,7 +99,7 @@
                         Console.ReadKey();
                         Console.Clear();
                         Console.WriteLine($"Lövések: {lovesekSzama} | Megmaradt aknák: {megmaradtAknak} | Hatékonyság: {hatekonysag:0.##}%");
-                        Console.WriteLine(uzenet);
+                        Console.WriteLine(utolsoUzenet);
                         Console.WriteLine();
                     }
                     else
@@ -136,7 +136,7 @@
                             Console.ReadKey();
                             Console.Clear();
                             Console.WriteLine($"Lövések: {lovesekSzama} | Megmaradt aknák: {megmaradtAknak} | Hatékonyság: {hatekonysag:0.##}%");
-                            Console.WriteLine(uzenet);
+                            Console.WriteLine(utolsoUzenet);
                             Console.WriteLine($"Lövés oszlopa: {lovesOszlopa}");
                             Console.WriteLine();
                         }
@@ -160,20 +160,21 @@
                     {
                         terkep[sorIndex, oszlopIndex] = 2;
                         semlegesitettAknak++;
-                        uzenet = $"TALÁLAT! Akna semlegesítve ({lovesOszlopa}. oszlop, {lovesSora}. sor).";
+                        utolsoUzenet = $"TALÁLAT! Akna semlegesítve ({lovesOszlopa}. oszlop, {lovesSora}. sor).";
                     }
                     else if (mezoErtek == 2)
                     {
-                        uzenet = $"Ide már lőttél ({lovesOszlopa}. oszlop, {lovesSora}. sor) — ez az akna már semlegesítve van.";
+                        utolsoUzenet = $"Ide már lőttél ({lovesOszlopa}. oszlop, {lovesSora}. sor) — ez az akna már semlegesítve van.";
                     }
                     else if (mezoErtek == 3)
                     {
-                        uzenet = $"Ide már lőttél ({lovesOszlopa}. oszlop, {lovesSora}. sor) — üres mező volt.";
+                        utolsoUzenet = $"Ide már lőttél ({lovesOszlopa}. oszlop, {lovesSora}. sor) — üres mező volt.";
                     }
                     else
                     {
                         terkep[sorIndex, oszlopIndex] = 3;
-                        uzenet = $"Mellé! Üres mező ({lovesOszlopa}. oszlop, {lovesSora}. sor).";
+                        string muszerJelzes = KeresoMuszer(terkep, sorIndex, oszlopIndex);
+                        utolsoUzenet = $"Mellé! Üres mező ({lovesOszlopa}. oszlop, {lovesSora}. sor). {muszerJelzes}";
                     }
                 }
             }
@@ -223,6 +224,81 @@
             }
 
             return terkep;
+        }
+
+        static string KeresoMuszer(int[,] terkep, int sorIndex, int oszlopIndex)
+        {
+            int sorok = terkep.GetLength(0);
+            int oszlopok = terkep.GetLength(1);
+            string talalatok = "";
+
+            for (int dSor = -1; dSor <= 1; dSor++)
+            {
+                for (int dOszlop = -1; dOszlop <= 1; dOszlop++)
+                {
+                    if (dSor == 0 && dOszlop == 0)
+                    {
+                        continue;
+                    }
+
+                    int szomszedSor = sorIndex + dSor;
+                    int szomszedOszlop = oszlopIndex + dOszlop;
+
+                    if (szomszedSor >= 0 && szomszedSor < sorok && szomszedOszlop >= 0 && szomszedOszlop < oszlopok)
+                    {
+                        if (terkep[szomszedSor, szomszedOszlop] == 1)
+                        {
+                            string irany = IranyNev(dSor, dOszlop);
+                            if (talalatok != "")
+                            {
+                                talalatok = talalatok + ", ";
+                            }
+                            talalatok = talalatok + irany;
+                        }
+                    }
+                }
+            }
+
+            if (talalatok == "")
+            {
+                return "A vizsgált mezőkön nincs akna.";
+            }
+
+            return "Keresőműszer - aktív akna itt: " + talalatok + ".";
+        }
+
+        static string IranyNev(int dSor, int dOszlop)
+        {
+            if (dSor == -1 && dOszlop == 0)
+            {
+                return "észak (fel)";
+            }
+            if (dSor == 1 && dOszlop == 0)
+            {
+                return "dél (le)";
+            }
+            if (dSor == 0 && dOszlop == 1)
+            {
+                return "kelet (jobbra)";
+            }
+            if (dSor == 0 && dOszlop == -1)
+            {
+                return "nyugat (balra)";
+            }
+            if (dSor == -1 && dOszlop == 1)
+            {
+                return "északkelet (jobb fel)";
+            }
+            if (dSor == -1 && dOszlop == -1)
+            {
+                return "északnyugat (bal fel)";
+            }
+            if (dSor == 1 && dOszlop == 1)
+            {
+                return "délkelet (jobb le)";
+            }
+
+            return "délnyugat (bal le)";
         }
 
         static void TerkepKirajzolasa(int[,] terkep)
