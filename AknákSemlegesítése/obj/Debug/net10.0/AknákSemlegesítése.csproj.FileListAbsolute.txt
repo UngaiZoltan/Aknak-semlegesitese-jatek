@@ -13,3 +13,4 @@ C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debu
 C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.genruntimeconfig.cache
 C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\ref\AknákSemlegesítése.dll
 C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\Akn_kSem.D717AFA2.Up2Date
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.sourcelink.json

@@ -5,8 +5,8 @@
         static void Main(string[] args)
         {
 
-            byte oszlopok = 0;
-            byte sorok = 0;
+            int oszlopok = 0;
+            int sorok = 0;
 
             do
             {
@@ -30,6 +30,80 @@
 
             Console.WriteLine($"Oszlopok száma: {oszlopok}");
             Console.WriteLine($"Sorok száma: {sorok}");
+
+            int aknakFelsoHatara = (sorok * oszlopok) / 10;
+            int aknaAlsoHatara = 1;
+
+            int aknakSzama = 0;
+
+            do
+            {
+                Console.Clear();
+                Console.WriteLine($"Add meg hogy mennyi akna legyen: ({aknaAlsoHatara}-{aknakFelsoHatara}) ");
+                aknakSzama = Convert.ToInt32(Console.ReadLine());
+
+            } while (aknakSzama < aknaAlsoHatara || aknakSzama > aknakFelsoHatara);
+
+            Console.Clear();
+
+            Console.WriteLine($"Oszlopok száma: {oszlopok}");
+            Console.WriteLine($"Sorok száma: {sorok}");
+            Console.WriteLine($"Aknák száma: {aknakSzama}");
+
+            int[,] terkep = TerkepLetrehozasa(sorok,oszlopok,aknakSzama);
+            TerkepKirajzolasa(terkep);
+        }
+
+        static int[,] TerkepLetrehozasa(int sorok,int oszlopok,int aknakSzama)
+        {
+            int[,] terkep = new int[sorok, oszlopok];
+
+            Random veletlen = new Random();
+
+            int aktivAknak = 0;
+
+            while (aktivAknak < aknakSzama)
+            {
+                int sor = veletlen.Next(sorok);
+                int oszlop = veletlen.Next(oszlopok);
+
+                if (terkep[sor, oszlop] == 0)
+                {
+                    terkep[sor, oszlop] = 1;
+                    aktivAknak++;
+                }
+            }
+
+            return terkep;
+        }
+
+        static void TerkepKirajzolasa(int[,] terkep)
+        {
+            int sorok = terkep.GetLength(0);
+            int oszlopok = terkep.GetLength(1);
+
+            for (int sorIdx = 0; sorIdx < sorok; sorIdx++)
+            {
+                for (int oszlopIdx = 0; oszlopIdx < oszlopok; oszlopIdx++)
+                {
+                    int ertek = terkep[sorIdx, oszlopIdx];
+
+                    if (ertek == 2)
+                    {
+                        Console.Write("X ");
+                    }
+                    else if (ertek == 3)
+                    {
+                        Console.Write("o ");
+                    }
+                    else
+                    {
+                        Console.Write(". ");
+                    }
+                }
+
+                Console.WriteLine();
+            }
         }
     }
 }
