@@ -1,0 +1,15 @@
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\bin\Debug\net10.0\AknákSemlegesítése.exe
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\bin\Debug\net10.0\AknákSemlegesítése.deps.json
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\bin\Debug\net10.0\AknákSemlegesítése.runtimeconfig.json
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\bin\Debug\net10.0\AknákSemlegesítése.dll
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\bin\Debug\net10.0\AknákSemlegesítése.pdb
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.AssemblyInfoInputs.cache
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.AssemblyInfo.cs
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.csproj.CoreCompileInputs.cache
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.dll
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\refint\AknákSemlegesítése.dll
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.pdb
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\AknákSemlegesítése.genruntimeconfig.cache
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\ref\AknákSemlegesítése.dll
+C:\Users\UZ-PC\source\repos\AknákSemlegesítése\AknákSemlegesítése\obj\Debug\net10.0\Akn_kSem.D717AFA2.Up2Date

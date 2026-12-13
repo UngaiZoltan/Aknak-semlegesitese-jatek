@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UZ-PC\\source\\repos\\Akn\u00E1kSemleges\u00EDt\u00E9se\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E89B2E3A-A22A-49FA-BED5-DE80D9E3A398}|Akn\u00E1kSemleges\u00EDt\u00E9se\\Akn\u00E1kSemleges\u00EDt\u00E9se.csproj|c:\\users\\uz-pc\\source\\repos\\akn\u00E1ksemleges\u00EDt\u00E9se\\akn\u00E1ksemleges\u00EDt\u00E9se\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E89B2E3A-A22A-49FA-BED5-DE80D9E3A398}|Akn\u00E1kSemleges\u00EDt\u00E9se\\Akn\u00E1kSemleges\u00EDt\u00E9se.csproj|solutionrelative:akn\u00E1ksemleges\u00EDt\u00E9se\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UZ-PC\\source\\repos\\Akn\u00E1kSemleges\u00EDt\u00E9se\\Akn\u00E1kSemleges\u00EDt\u00E9se\\Program.cs",
+              "RelativeDocumentMoniker": "Akn\u00E1kSemleges\u00EDt\u00E9se\\Program.cs",
+              "ToolTip": "C:\\Users\\UZ-PC\\source\\repos\\Akn\u00E1kSemleges\u00EDt\u00E9se\\Akn\u00E1kSemleges\u00EDt\u00E9se\\Program.cs",
+              "RelativeToolTip": "Akn\u00E1kSemleges\u00EDt\u00E9se\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T10:02:06.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
